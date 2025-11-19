@@ -1,0 +1,1 @@
+{"name":"Local: cauD","url":"d:\\STUDY\\CODEPTIT_PYTHON\\cauD.py","tests":[{"id":1760607092536,"input":"8","output":""},{"id":1760607098810,"input":"12","output":""},{"id":1760607103321,"input":"1000000","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\STUDY\\CODEPTIT_PYTHON\\cauD.py","group":"local","local":true}

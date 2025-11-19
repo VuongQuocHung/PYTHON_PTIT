@@ -1,0 +1,1 @@
+{"name":"Local: cau3","url":"d:\\STUDY\\CODEPTIT_PYTHON\\thuc_hanh_buoi_1\\cau3.py","tests":[{"id":1757829956952,"input":"3\n1 1 0\n1 1 1\n1 0 0","output":""},{"id":1757829967560,"input":"2\n1 0 0\n0 1 1","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\STUDY\\CODEPTIT_PYTHON\\thuc_hanh_buoi_1\\cau3.py","group":"local","local":true}

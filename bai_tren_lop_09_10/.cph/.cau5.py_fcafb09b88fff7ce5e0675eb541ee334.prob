@@ -1,0 +1,1 @@
+{"name":"Local: cau5","url":"d:\\STUDY\\CODEPTIT_PYTHON\\bai_tren_lop_09_10\\cau5.py","tests":[{"id":1760002859752,"input":"4 4 2\n1 2 3 4\n5 6 7 8\n9 10 11 12\n13 14 15 16\n1 0\n0 1","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\STUDY\\CODEPTIT_PYTHON\\bai_tren_lop_09_10\\cau5.py","group":"local","local":true}

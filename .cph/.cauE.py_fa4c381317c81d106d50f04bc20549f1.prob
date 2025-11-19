@@ -1,0 +1,1 @@
+{"name":"Local: cauE","url":"d:\\STUDY\\CODEPTIT_PYTHON\\cauE.py","tests":[{"id":1760607604233,"input":"4\n2 5 9\n3 5 9\n3 5 11\n4 5 11","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\STUDY\\CODEPTIT_PYTHON\\cauE.py","group":"local","local":true}

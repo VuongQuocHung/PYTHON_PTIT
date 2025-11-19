@@ -1,0 +1,1 @@
+{"name":"Local: PY03018","url":"d:\\STUDY\\CODEPTIT_PYTHON\\PY03018.py","tests":[{"id":1758563001287,"input":"1\n3 3\n2 1 2\n1 2 4\n1 3 2","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\STUDY\\CODEPTIT_PYTHON\\PY03018.py","group":"local","local":true}
